@@ -1,0 +1,164 @@
+{
+  "base_url": "https://pesce.ac.in/",
+  "intents": [
+    {"tag": "greeting", "label": "Say hello",
+     "patterns": ["hi", "hello", "hey", "hii", "good morning", "good afternoon", "good evening", "hello there", "namaste", "hey bot", "anybody there"],
+     "responses": ["Hello! I'm **PESCE Bot**, your college enquiry assistant for P.E.S. College of Engineering, Mandya. Ask me about admissions, courses, fees, placements, hostel and more. You can also try the **Branch Finder**."],
+     "suggestions": ["Branch Finder", "Courses offered", "Admission process", "Placements"]},
+
+    {"tag": "goodbye", "label": "Say goodbye",
+     "patterns": ["bye", "goodbye", "see you", "see you later", "talk to you later", "i am leaving", "ok bye", "exit", "quit"],
+     "responses": ["Goodbye! All the best. Visit https://pesce.ac.in/ any time for more details."],
+     "suggestions": []},
+
+    {"tag": "thanks", "label": "Thank you",
+     "patterns": ["thanks", "thank you", "thank you so much", "thanks a lot", "that was helpful", "great thanks", "nice", "awesome", "cool thanks"],
+     "responses": ["You're welcome! Anything else I can help you with?"],
+     "suggestions": ["Courses offered", "Placements", "Hostel"]},
+
+    {"tag": "bot_identity", "label": "About this bot",
+     "patterns": ["who are you", "what are you", "what is your name", "are you a robot", "are you human", "what can you do", "help", "help me", "how can you help me", "what can i ask you"],
+     "responses": ["I'm **PESCE Bot**, an NLP chatbot built in Python. I can answer questions about PESCE Mandya: about the college, courses, admissions, fees, scholarships, placements, hostel, library, sports, contact details and more.\n\nSpecial features: spelling correction, follow-up memory (ask \"what about ECE?\"), and a **Branch Finder** that recommends a branch from your interests."],
+     "suggestions": ["Branch Finder", "About the college", "Admission process"]},
+
+    {"tag": "about_college", "label": "About the college",
+     "patterns": ["tell me about the college", "about pesce", "about pes college of engineering", "what is pesce", "college overview", "give me information about your college", "tell me about pes mandya", "introduce your college", "history of the college", "when was the college started", "who started the college", "who founded pes college", "established year", "founder of the college"],
+     "responses": ["**P.E.S. College of Engineering (PESCE), Mandya** was started in **1962** by People's Education Society® Mandya under the leadership of Late Sri K. V. Shankara Gowda.\n\n- Permanently affiliated to **VTU, Belagavi**\n- **Autonomous** (UGC) since 2008-09\n- Recognised by **AICTE**; accredited by **NBA** and **NAAC (A Grade)**\n- Grant-in-Aid institution (Govt. of Karnataka), TEQIP beneficiary\n- 4000+ students\n\nRead more: [About PESCE](https://pesce.ac.in/about-pes-college-of-engineering.php)"],
+     "suggestions": ["Accreditation", "Courses offered", "Location"]},
+
+    {"tag": "accreditation", "label": "Accreditation and affiliation",
+     "patterns": ["is the college naac accredited", "nba accreditation", "naac grade", "is pesce autonomous", "which university is the college affiliated to", "is it affiliated to vtu", "is the college approved by aicte", "ugc autonomous", "accreditation details", "affiliation", "is this college recognised"],
+     "responses": ["PESCE is **affiliated to VTU, Belagavi**, **autonomous** (UGC, since 2008-09), **approved by AICTE**, **NBA accredited** (all eligible branches) and **NAAC accredited with A Grade**. It is also World Bank funded (TEQIP).\n\nDetails: [NAAC](https://pesce.ac.in/naac.php) | [NBA](https://pesce.ac.in/pesnba.php) | [NIRF](https://pesce.ac.in/nirf.php)"],
+     "suggestions": ["Rankings", "Courses offered"]},
+
+    {"tag": "rankings", "label": "Rankings",
+     "patterns": ["college ranking", "what is the rank of pesce", "nirf rank", "is it a good college", "how good is pesce", "best engineering college in mandya", "rank among engineering colleges", "india today ranking", "outlook ranking", "reputation of the college"],
+     "responses": ["As listed on the college website: ranked **201-300** among engineering colleges and **11-50 among innovations** (NIRF), NAAC **A Grade**, NBA accredited, and **117th** in the India Today survey (Aug 2026 news). See [NIRF page](https://pesce.ac.in/nirf.php)."],
+     "suggestions": ["Accreditation", "Placements"]},
+
+    {"tag": "courses_ug", "label": "B.E. courses",
+     "patterns": ["what courses do you offer", "list of courses", "which branches are available", "undergraduate courses", "be courses", "btech branches", "engineering branches available", "what programs are offered", "available branches in pesce", "courses offered", "which engineering streams do you have", "branches list", "total intake", "how many seats", "intake of each branch"],
+     "responses": ["**B.E. programmes at PESCE:**\n1. Automobile Engineering\n2. Civil Engineering\n3. Computer Science & Engineering\n4. CSE (AI & ML)\n5. CSE (Data Science)\n6. Computer Science & Business System\n7. Electronics & Communication Engg.\n8. ECE (VLSI Design & Technology)\n9. Electrical & Electronics Engg.\n10. Industrial & Production Engg.\n11. Information Science & Engg.\n12. Mechanical Engineering\n13. Robotics & Artificial Intelligence Engg.\n\nIntake details: [Academic Office](https://pesce.ac.in/academic-office.php#course)\n\nNot sure which one to pick? Try the **Branch Finder**!"],
+     "suggestions": ["Branch Finder", "PG courses", "Admission process"]},
+
+    {"tag": "courses_pg", "label": "PG and PhD courses",
+     "patterns": ["postgraduate courses", "pg courses", "do you offer mtech", "masters programs", "mca admission", "mba course", "phd programs", "doctoral programs", "mtech specializations", "what pg programs are available", "research programs", "do you have mba", "do you have mca"],
+     "responses": ["**Postgraduate programmes:**\n- **M.Tech:** CSE, Machine Design, VLSI & Embedded Systems, Civil (CAD)\n- **MCA** (Master of Computer Applications)\n- **MBA** (Master of Business Administration)\n- **Ph.D.** (140+ Ph.D.s awarded)\n\nMore: [Ph.D. & Research](https://pesce.ac.in/phd.php)"],
+     "suggestions": ["MCA", "MBA", "Fee structure"]},
+
+    {"tag": "department_info", "label": "Department information",
+     "patterns": ["tell me about the department", "department details", "information about cse", "about ece department", "tell me about mechanical", "who is the hod", "hod of department", "faculty details", "department faculty", "labs in the department", "about civil engineering", "tell me about ai and ml branch", "about the data science department", "what is taught in this branch", "syllabus of the branch", "scope of the branch", "details of the branch"],
+     "responses": ["Here is the information page for the department."],
+     "suggestions": ["CSE", "ISE", "ECE", "AI & ML", "Mechanical", "Civil"]},
+
+    {"tag": "recommend_branch", "label": "Branch Finder",
+     "patterns": ["which branch should i take", "which branch is best for me", "suggest a branch", "help me choose a branch", "which course is best", "i am confused which branch to choose", "recommend a course for me", "branch finder", "which engineering branch suits me", "what should i study", "guide me to select branch", "best branch for placements", "which department is good for me", "choose my branch", "i do not know which branch to select"],
+     "responses": ["Let's find your branch!"],
+     "suggestions": []},
+
+    {"tag": "admission_process", "label": "Admission process",
+     "patterns": ["how to apply", "admission process", "how can i get admission", "how to join the college", "admission procedure", "is admission open", "admissions open", "how do i take admission", "kcet admission", "comedk admission", "ugcet counselling", "seat selection", "management quota", "lateral entry admission", "eligibility for admission", "documents required for admission", "last date to apply", "apply online", "when does admission start"],
+     "responses": ["For admissions, see the official [Admissions page](https://pesce.ac.in/admissions.php). The website announces *\"Admission Open\"* notices there and in [Announcements](https://pesce.ac.in/announcement.php).\n\nB.E. seat allotment generally follows the Karnataka counselling process (the college has hosted U.G.C.E.T. seat-selection counselling programmes). Please confirm the current-year eligibility, dates and documents on the admissions page or with the admissions office."],
+     "suggestions": ["Fee structure", "Scholarships", "Contact"]},
+
+    {"tag": "fees", "label": "Fee structure",
+     "patterns": ["what is the fee", "fee structure", "how much is the fee", "tuition fees", "course fees", "fees for first year", "fees for engineering", "cost of studying", "how much do i have to pay", "fee details", "fees for mba", "fees for mtech", "fee payment date", "last date to pay fees", "aided fee", "unaided fee"],
+     "responses": ["Fees depend on the course, year and seat category (**Aided / Un-aided**). The college publishes year-wise fee structures (B.E. 2nd, 3rd, 4th year for AY 2026-27, plus M.Tech, MBA and MCA) under [Announcements](https://pesce.ac.in/announcement.php) and on the [Admissions page](https://pesce.ac.in/admissions.php)."],
+     "suggestions": ["Scholarships", "Admission process", "Hostel"]},
+
+    {"tag": "scholarship", "label": "Scholarships",
+     "patterns": ["are scholarships available", "scholarship details", "financial aid", "aicte scholarship", "yashasvi scholarship", "scholarship for students", "fee concession", "how to get a scholarship", "government scholarships", "fellowship schemes", "can i get financial help"],
+     "responses": ["The college shares scholarship notices in [Announcements](https://pesce.ac.in/announcement.php), including the **AICTE YASHASVI Scholarship Scheme**, **AICTE scholarship/fellowship schemes** and **AICTE student development schemes**. Contact the college office for state and central government scholarships."],
+     "suggestions": ["Fee structure", "Contact"]},
+
+    {"tag": "change_branch", "label": "Change of branch",
+     "patterns": ["can i change my branch", "change of branch", "branch change process", "how to switch branch", "circular for change of branch", "branch transfer"],
+     "responses": ["The college issues a circular **\"Inviting Applications for the Change of Branch\"** in [Announcements](https://pesce.ac.in/announcement.php). Eligibility and dates are given in the circular."],
+     "suggestions": ["Courses offered", "Contact"]},
+
+    {"tag": "placements", "label": "Placements",
+     "patterns": ["how are the placements", "placement details", "placement record", "which companies visit the campus", "top recruiters", "highest package", "average package", "salary offered", "how many students got placed", "campus placements", "job opportunities", "placement statistics", "placement cell", "internships", "is placement good", "package offered to students", "companies visiting college", "do you provide placement"],
+     "responses": ["**Placements at PESCE**\n- **1000+ placements** highlighted on the website\n- A package of **28.45 LPA** was announced in college news (Aug 2026)\n- Recruiters include **Infosys** (Specialist Programmer / Digital Specialist), **TCS, Accenture, Amazon, Cisco, Flipkart, Amadeus, Texas Instruments, Visa, JSW** and more\n- Regular internships, skill-training programmes and alumni talks\n\nFull details: [Placement Cell](https://pesce.ac.in/placement.php)"],
+     "suggestions": ["Skill programs", "Branch Finder", "Alumni"]},
+
+    {"tag": "hostel", "label": "Hostel",
+     "patterns": ["is hostel available", "hostel facilities", "hostel fees", "boys hostel", "girls hostel", "accommodation for students", "where will i stay", "hostel details", "hostel food", "hostel rules", "dormitory facility", "can i stay in hostel", "mess facility"],
+     "responses": ["Yes, PESCE offers **hostel facilities** for students. Rooms, mess, rules and fees are listed on the [Hostel page](https://pesce.ac.in/hostel.php). Contact the college office for seat availability."],
+     "suggestions": ["Canteen", "Fee structure", "Library"]},
+
+    {"tag": "library", "label": "Library",
+     "patterns": ["library facilities", "is there a library", "library timings", "how many books are there in library", "digital library", "e resources", "journals available", "can i borrow books", "reading room", "library details"],
+     "responses": ["PESCE has a library for students and faculty with books, journals and e-resources. See the [Library page](https://pesce.ac.in/library.php) for timings and resources."],
+     "suggestions": ["Hostel", "Sports"]},
+
+    {"tag": "canteen", "label": "Canteen",
+     "patterns": ["is there a canteen", "canteen facilities", "food on campus", "where can i eat", "cafeteria", "canteen timings", "snacks in college", "lunch in college"],
+     "responses": ["Yes, the campus has a **canteen**. See the [Canteen page](https://pesce.ac.in/canteen.php). Other facilities include a Bank ATM, dispensary, cooperative society and guest house."],
+     "suggestions": ["Hostel", "Facilities"]},
+
+    {"tag": "sports", "label": "Sports",
+     "patterns": ["sports facilities", "playground", "which games are available", "cricket ground", "kabaddi team", "football team", "gym facility", "indoor games", "sports achievements", "physical education", "can i play sports in college"],
+     "responses": ["PESCE has sports facilities and a Physical Education department. College teams take part in **VTU inter-collegiate** events (e.g., kabaddi, kho-kho, football, softball). See the [Sports page](https://pesce.ac.in/sports.php)."],
+     "suggestions": ["Clubs", "Events"]},
+
+    {"tag": "facilities", "label": "Campus facilities",
+     "patterns": ["what facilities are available", "campus facilities", "infrastructure", "dispensary", "medical facility", "bank atm on campus", "guest house", "wifi in campus", "is the campus safe", "secure campus", "cooperative society", "labs available"],
+     "responses": ["Campus facilities: [Library](https://pesce.ac.in/library.php), [Hostels](https://pesce.ac.in/hostel.php), [Canteen](https://pesce.ac.in/canteen.php), [Sports](https://pesce.ac.in/sports.php), [Bank ATM](https://pesce.ac.in/bank_atm.php), [Dispensary](https://pesce.ac.in/Dispensary.php), [Cooperative Society](https://pesce.ac.in/Cooperative_Society.php), [Guest House](https://pesce.ac.in/guest-house.php) and a [Secure Campus](https://pesce.ac.in/secure-campus.php)."],
+     "suggestions": ["Hostel", "Library", "Canteen"]},
+
+    {"tag": "transport", "label": "College bus",
+     "patterns": ["is there a college bus", "bus facility", "transport facility", "bus pass", "how to apply for bus", "college bus routes", "bus timings", "how to reach the college by bus"],
+     "responses": ["The college announces **college bus facility applications** in [Announcements](https://pesce.ac.in/announcement.php). For routes and fees, contact the college office."],
+     "suggestions": ["Location", "Contact"]},
+
+    {"tag": "location", "label": "Location",
+     "patterns": ["where is the college", "college address", "location of pesce", "how to reach the college", "college location", "where is pes mandya", "distance from bangalore", "pin code of the college", "address of college", "how far is mandya from bengaluru"],
+     "responses": ["**P.E.S. College of Engineering, Mandya, Karnataka - 571 401.** Mandya is roughly 100 km from Bengaluru. Map and full address: [Contact page](https://pesce.ac.in/contact-us.php)."],
+     "suggestions": ["Contact", "College bus"]},
+
+    {"tag": "contact", "label": "Contact details",
+     "patterns": ["contact number", "phone number", "email id", "how can i contact the college", "contact details", "admission office contact", "principal contact", "talk to someone", "helpline", "college website", "customer care", "contact us", "call the college"],
+     "responses": ["Please use the official [Contact page](https://pesce.ac.in/contact-us.php) for current phone numbers and emails. Website: https://pesce.ac.in/ | Address: Mandya, Karnataka - 571 401."],
+     "suggestions": ["Location", "Admission process"]},
+
+    {"tag": "academics", "label": "Academic calendar and exams",
+     "patterns": ["academic calendar", "when does the semester start", "exam schedule", "examination details", "controller of examination", "regulations and curriculum", "syllabus download", "results", "graduation day", "semester dates", "exam timetable", "vtu syllabus", "academic office"],
+     "responses": ["Academic resources:\n- [Academic Calendar](https://pesce.ac.in/academic-office.php#academic-calender)\n- [Regulations & Curriculum](https://pesce.ac.in/academic-office.php#regulations)\n- [Controller of Examination](https://pesce.ac.in/coe.php)\n- [Graduation Day](https://pesce.ac.in/academic-office.php#graduation)"],
+     "suggestions": ["Fee structure", "Events"]},
+
+    {"tag": "research", "label": "Research and innovation",
+     "patterns": ["research facilities", "research at pesce", "incubator", "startup support", "patents", "publications", "innovation centre", "biofuel centre", "nain grant", "iic", "can i do phd", "sponsored research", "teqip"],
+     "responses": ["PESCE has **140+ Ph.D.s awarded** and **2050+ publications**, a startup **Incubator**, a **Biofuel Centre**, an **Institution's Innovation Council (IIC)** and NAIN 2.0 grants for departments. See [Research](https://pesce.ac.in/phd.php), [Incubator](https://pesce.ac.in/incubator.php) and [Biofuel Centre](https://pesce.ac.in/biofeul.php)."],
+     "suggestions": ["Ph.D. programs", "Industry partners"]},
+
+    {"tag": "industry_collab", "label": "Industry partners",
+     "patterns": ["industry collaborations", "mou with companies", "which companies have mou", "intel collaboration", "mongodb", "industry partners", "tie ups with companies", "partnerships"],
+     "responses": ["PESCE has signed MoUs/collaborations with organisations such as **Intel, MongoDB, ANNAM.AI, Garuda Aerospace** and others, which support skill training, workshops and internships. See [News](https://pesce.ac.in/news-all.php)."],
+     "suggestions": ["Placements", "Skill programs"]},
+
+    {"tag": "skill_programs", "label": "Skill programs and workshops",
+     "patterns": ["skill development programs", "workshops in college", "python training", "are there any training programs", "technical talks", "hands on workshops", "ai workshop", "certification courses", "faculty development programs", "hackathon"],
+     "responses": ["PESCE regularly runs **skill development programmes, hands-on workshops and technical talks**, for example on Python, Full Stack, Applied LLMs/GenAI, NLP & Deep Learning, Embedded Systems, VLSI, DevOps, SQL & Power BI. Hackathons like **HackSprint** also take place. Latest list: [News](https://pesce.ac.in/news-all.php)."],
+     "suggestions": ["Events", "Placements"]},
+
+    {"tag": "clubs", "label": "Clubs and student life",
+     "patterns": ["student clubs", "technical clubs", "iste chapter", "cultural activities", "college fest", "student life", "extracurricular activities", "nss", "bis club", "is there a coding club", "clubs and activities"],
+     "responses": ["Student life at PESCE includes the **ISTE chapter**, **IIC**, **BIS Club**, technical fests (Techno-Sphere, Tech Premiere League, HackSprint), cultural events like **Kannada Kalotsava**, sports, blood-donation camps and community work camps."],
+     "suggestions": ["Events", "Sports"]},
+
+    {"tag": "events", "label": "News and events",
+     "patterns": ["latest news", "upcoming events", "what is happening in college", "college events", "recent achievements", "announcements", "news and updates", "latest announcements", "any new circular", "alumni meet"],
+     "responses": ["Latest happenings: [News & Events](https://pesce.ac.in/news-all.php) and official [Announcements](https://pesce.ac.in/announcement.php) (fee structures, scholarships, circulars)."],
+     "suggestions": ["Fee structure", "Scholarships"]},
+
+    {"tag": "alumni", "label": "Alumni",
+     "patterns": ["alumni association", "about alumni", "tell me about alumni", "tell me about the alumni of the college", "distinguished alumni", "famous alumni", "alumni network", "where do alumni work", "alumni meet details"],
+     "responses": ["Alumni of PESCE work at companies like Morgan Stanley, Tech Mahindra and many startups. See the [Alumni page](https://pesce.ac.in/alumni.php) and [Distinguished Alumni](https://pesce.ac.in/distinguished-alumni.php)."],
+     "suggestions": ["Placements", "Events"]},
+
+    {"tag": "smalltalk", "label": "Small talk",
+     "patterns": ["how are you", "how is it going", "what is up", "are you fine", "tell me something", "you are smart", "i am bored", "good bot"],
+     "responses": ["I'm doing great, thanks for asking! Ask me anything about PESCE Mandya."],
+     "suggestions": ["Courses offered", "Placements"]}
+  ]
+}

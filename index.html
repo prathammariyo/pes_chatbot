@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PESCE Bot - College Enquiry Assistant</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="logo">P</div>
+    <div>
+      <h1>PESCE Bot</h1>
+      <p>P.E.S. College of Engineering, Mandya - Enquiry Assistant</p>
+    </div>
+    <button id="finder" class="finder" title="Recommend a branch from your interests">Branch Finder</button>
+  </header>
+
+  <main id="chat" aria-live="polite"></main>
+
+  <div id="chips" class="chips"></div>
+
+  <form id="form" autocomplete="off">
+    <button type="button" id="mic" class="icon" title="Speak your question (English)">&#127908;</button>
+    <input id="input" type="text" placeholder="Ask about admissions, fees, placements..." maxlength="500" required>
+    <button type="submit" class="send">Send</button>
+  </form>
+  <footer>Answers are based on pesce.ac.in. Please confirm important details with the college office.</footer>
+</div>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

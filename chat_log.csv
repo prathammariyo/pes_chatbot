@@ -1,0 +1,13 @@
+time,session,message,intent,confidence
+2026-12-01T07:30:36,f7317edc,Hello,greeting,0.98
+2026-12-01T07:30:45,f7317edc,Branch Finder,recommend_branch,0.94
+2026-12-01T07:31:15,f7317edc,Tell me about ComputerScience Enginerring,recommend_branch,0.95
+2026-12-01T07:31:32,f7317edc,Fee structure,fees,0.97
+2026-12-01T07:31:36,f7317edc,Hostel,hostel,0.76
+2026-12-01T07:31:42,f7317edc,Canteen,canteen,0.98
+2026-12-01T07:31:45,f7317edc,Facilities,facilities,0.45
+2026-12-01T07:31:48,f7317edc,Library,library,0.99
+2026-12-01T07:31:59,f7317edc,Admission,admission_process,0.87
+2026-12-01T07:32:08,f7317edc,Branch Finder,recommend_branch,0.94
+2026-12-01T07:32:12,f7317edc,I enjoy cars and engines,recommend_branch,0.95
+2026-12-01T07:32:20,f7317edc,Admission process,admission_process,0.97
